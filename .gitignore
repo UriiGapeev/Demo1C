@@ -1,0 +1,21 @@
+# Служебные файлы Eclipse/EDT
+.settings/
+.classpath
+.metadata/
+bin/
+build/
+
+# Результаты сборки и выгрузки 1С
+*.dt
+*.cf
+*.cfe
+*.epf
+*.erf
+*.log
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~

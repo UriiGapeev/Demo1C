@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18d0d94d-f5ee-48bf-8d4d-e36f2918d85d">
+  <name>ОбъектыСОшибкамиЗаполненияКабинетСотрудника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объекты с ошибками заполнения кабинет сотрудника</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

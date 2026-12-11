@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b79e4cd9-1a48-4cb7-ba4b-bec973f4179b">
+  <name>ИнтеграцияСЯндексМаркетВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция с яндекс маркет вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>
